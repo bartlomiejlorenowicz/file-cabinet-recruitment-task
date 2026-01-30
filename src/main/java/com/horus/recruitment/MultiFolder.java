@@ -1,4 +1,8 @@
 package com.horus.recruitment;
 
-public interface MultiFolder {
+import java.util.List;
+
+public interface MultiFolder extends Folder {
+
+    List<Folder> getFolders();
 }
